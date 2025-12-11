@@ -1,0 +1,165 @@
+<!-- This tells the browser that this is an HTML5 document -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Character encoding for proper text display -->
+  <meta charset="UTF-8" />
+
+  <!-- Makes the website responsive on mobile devices -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <!-- Title that appears on the browser tab -->
+  <title>Full Stack Development</title>
+
+  <!-- Linking external CSS file for styling -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<!-- Sidebar Navigation -->
+<div class="sidebar">
+  <a href="#intro">📘 Introduction</a>
+  <a href="#fullstack">📚 Full Stack</a>
+  <a href="#html">🧩 HTML</a>
+  <a href="#css">🎨 CSS</a>
+  <a href="#bootstrap">🅱️ Bootstrap</a>
+  <a href="#javascript">⚡ JavaScript</a>
+</div>
+
+<!-- Main content area -->
+<div class="main-content">
+
+
+
+  <!-- Introduction section -->
+  <section id="intro" class="section">
+    <h2>Introduction</h2>
+
+    <!-- Short explanation about the website purpose -->
+    <p>
+      Hi, it's me  Krishal Thapa, csdf student of sunderland university from 2024 b section and 
+      this portfolio shows my understanding of Full Stack Development,
+      HTML, CSS, Bootstrap, and JavaScript.
+    </p>
+  </section>
+
+  <!-- Full Stack Development section -->
+  <section id="fullstack" class="section brown-box">
+    <h2>What is Full Stack Development?</h2>
+
+    <!-- Explanation paragraph -->
+    <p>
+      Full stack development is the process of creating an entire web application
+      from beginning to end which include both the parts that users saw and the 
+      hidden systems that make everything work smoothly. Full Stack Development
+      means working on both the front-end
+      (what users see) and the back-end (server, database, and logic).
+    </p>
+
+  <!-- HTML section -->
+  <section id="html" class="section">
+    <h2>HTML (HyperText Markup Language)</h2>
+    <p>
+      HTML HTML (Hypertext Markup Language) is the standard language which is used to create the 
+      structure of web pages. It tells the browser what to display like it's text, images, buttons, 
+      forms, links, tables, or videos..
+    </p>
+
+    <!-- Sample HTML form -->
+    <div class="demo">
+      <h3>Demo: Simple HTML Form</h3>
+      <form>
+        <input type="text" placeholder="Enter your name" />
+        <input type="email" placeholder="Enter your email" />
+        <button type="button">Submit</button>
+      </form>
+
+      <small>This shows how HTML builds input fields and buttons.</small>
+    </div>
+  </section>
+
+  <!-- CSS section -->
+  <section id="css" class="section brown-box">
+    <h2>CSS (Cascading Style Sheets)</h2>
+    <p>
+      CSS styles the website using colors, spacing, layout, and visual effects. CSS is the 
+      part of web development that makes websites look clean, modern, and visually appealing. 
+      If HTML is the structure of a webpage, then CSS is everything that adds life to it like 
+      the colors, layouts, fonts, spacing, buttons, animations, and the overall design. Without 
+      CSS, every website would look plain and boring, like black text on a white background with 
+      no proper formatting. CSS allows designers and developers to create beautiful user interfaces 
+      that feel organized and fun to use.
+    </p>
+
+    <!-- Color changing demo -->
+    <div class="demo">
+      <h3>Demo: Color Change Box</h3>
+
+      <!-- A box that changes color -->
+      <div id="colorBox"></div>
+
+      <!-- Button that activates JavaScript color change -->
+      <button onclick="changeColor()">Change Color</button>
+
+      <small>This demonstrates how CSS and JavaScript work together.</small>
+    </div>
+  </section>
+
+  <!-- Bootstrap section -->
+  <section id="bootstrap" class="section">
+    <h2>Bootstrap Framework</h2>
+    <p>
+      Bootstrap framework is a popular front-end framework that helps developers 
+      create modern, responsive, and mobile friendly websites quickly and efficiently. 
+      Instead of writing all the HTML, CSS, and JavaScript from scratch, Bootstrap provides 
+      a collection of pre-designed components like buttons, forms, navigation bars, modals
+      and more. It uses a flexible 12 column grid system which makes it easy to organize page 
+      layouts which automatically adjust the different screen sizes whether it’s a desktop, tablet, 
+      or mobile device.
+    </p>
+
+    <div class="demo">
+      <h3>Example Link</h3>
+
+      <!-- Link to Bootstrap official website -->
+      <a href="https://getbootstrap.com" target="_blank" class="link-btn">
+        Visit Bootstrap Official Site
+      </a>
+
+      <small>This shows how external links work in HTML.</small>
+    </div>
+  </section>
+
+  <!-- JavaScript section -->
+  <section id="javascript" class="section brown-box">
+    <h2>JavaScript</h2>
+    <p>
+      JavaScript is a programming language which is mainly used to make 
+      websites interactive and dynamic. JavaScript adds the “action” by allowing things like 
+      clickable buttons, image sliders, pop-up messages, form validations, and animations. 
+      It runs directly in the user’s web browser, which means it can respond to user actions 
+      immediately without needing to reload the page. This makes websites more engaging and user friendly.
+    </p>
+
+    <div class="demo">
+      <h3>Demo: Live Text Change</h3>
+
+      <!-- Input box to type -->
+      <input type="text" id="liveInput" placeholder="Type something..." />
+
+      <!-- Output text that changes live -->
+      <p id="liveOutput"></p>
+
+      <small>This shows real-time input handling with JavaScript.</small>
+    </div>
+  </section>
+
+  <!-- Footer section -->
+  <footer>
+    <p>© 2025 Full Stack Portfolio</p>
+  </footer>
+
+  <!-- Linking external JavaScript file -->
+  <script src="script.js"></script>
+</div>
+</body>
+</html>

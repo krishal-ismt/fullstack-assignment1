@@ -1,0 +1,115 @@
+/* This removes default margin and padding from all elements */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Body background and main text color */
+body {
+  background-color: white;
+  color: #3e2723;
+  line-height: 1.6;
+}
+
+/* Sidebar navigation */
+.sidebar {
+  height: 100vh;
+  width: 240px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background: linear-gradient(180deg, #3e2723);
+  padding: 20px;
+  box-shadow: 5px 0 20px (0, 0, 0, 0.7);
+}
+
+/* Sidebar title */
+.logo {
+  color: white;
+  font-size: 22px;
+  margin-bottom: 30px;
+}
+
+/* Sidebar links */
+.sidebar a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  margin: 15px 0;
+  transition: 0.3s;
+}
+
+
+
+/* Main content styling */
+.main-content {
+  margin-left: 260px;
+  padding: 30px;
+}
+
+/* General section spacing */
+.section {
+  padding: 40px 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+/* Soft brown background box */
+.brown-box {
+  background-color: #efebe9;
+  border-radius: 10px;
+}
+
+/* Demo content box */
+.demo {
+  margin-top: 20px;
+  padding: 20px;
+  background: white;
+  border-radius: 10px;
+  border: 1px solid #d7ccc8;
+}
+
+/* Button and link styles */
+button, .link-btn {
+  background-color: #6d4c41;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  margin-top: 10px;
+  cursor: pointer;
+  border-radius: 5px;
+  text-decoration: none;
+  display: inline-block;
+}
+
+/* Input box style */
+input {
+  padding: 10px;
+  margin: 5px 0;
+  width: 100%;
+  border: 1px solid #bcaaa4;
+  border-radius: 5px;
+}
+
+/* Box used in CSS demo */
+#colorBox {
+  width: 100px;
+  height: 100px;
+  background-color: #8d6e63;
+  margin-bottom: 10px;
+  border-radius: 10px;
+}
+
+/* Footer design */
+footer {
+  text-align: center;
+  background-color: #5d4037;
+  color: white;
+  padding: 15px;
+  margin-top: 40px;
+}
